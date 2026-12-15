@@ -110,36 +110,80 @@
 </head>
 <body>
 
-    <!-- Sticky Navigation Bar -->
-    <nav class="navbar navbar-expand-lg">
-        <a class="navbar-brand" href="#">Bryan M. Bravo <small>Analytics Engineer | Data Scientist | Physics Student & Aspiring Researcher</small></a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="#home">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#professional">Professional</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#education">Education</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#projects">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
+<!-- Sticky Navigation Bar -->
+<nav class="navbar navbar-expand-lg">
 
+    <a class="navbar-brand" href="#home">
+        Bryan M. Bravo
+        <small>
+            Data Scientist | MSc Data Analytics | Physics Student |
+            Scientific Computing & Quantitative Modeling
+        </small>
+    </a>
+
+    <button class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ml-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#featured-project">
+                    Featured Project
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#education">
+                    Education
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#research-interests">
+                    Research Interests
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#professional">
+                    Experience
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#projects">
+                    Projects
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
     <!-- Home Section (Anchor for Home Link) -->
     <div id="home"></div>
 
@@ -148,29 +192,84 @@
         <div class="container">
             <h1>About Me</h1>
             <img src="./static/images/about/1.jpg" alt="Profile Picture" class="img-fluid">
-                <p>I’m a data and analytics professional with an MS in Data Analytics and experience in data architecture, engineering, and cloud-scale analytics, currently pursuing a BS in Physics at Arizona State University with plans to continue toward a PhD in Physics. Professionally, I build reliable, scalable data systems and transform complicated datasets into trusted insights using Python, PySpark, SQL, Databricks, AWS, and Azure.</p>
+                <p>I’m a data scientist and analytics professional with a master’s degree in Data Analytics and experience building forecasting systems, developing data pipelines, and transforming complex datasets into actionable insights. I’m currently pursuing a bachelor’s degree in Physics at Arizona State University, where I’m strengthening my skills in mathematics, quantitative modeling, and scientific reasoning.</p>
 
-                <p>My interests lie in physics, scientific computing, and data science, where I use advanced analytics, machine learning, and computational modeling to solve challenging scientific problems. I am especially interested to cosmology, computational physics, complex systems, and fundamental questions about the universe.</p>
+                <p>I’m interested in scientific computing, climate and sustainability, and using data-driven methods to understand complex systems. Long term, I aim to contribute to research and development efforts that advance science and technology through analytics, quantitative modeling, and scientific computing. Outside of work and study, I train for endurance events and spend time with my family.</p>
 
-                <p>My long-term goal is to bridge modern data science with scientific research, leveraging computation and quantitative reasoning to advance both research and our knowledge of the physical world.</p>
         </div>
     </section>
     
+<!-- Featured Project Section -->
+<section class="projects-section" id="featured-project">
+    <div class="container">
+        <h1>Featured Project</h1>
+
+        <div class="card">
+            <img src="./static/images/projects/dtmnngrfrm.jpg"
+                 class="card-img-top"
+                 alt="FX Reserves Forecasting">
+
+            <div class="card-body">
+                <h3>
+                    FX Reserves Forecasting with Multi‑Source Macroeconomic &
+                    Geopolitical Data
+                </h3>
+
+                <p>
+                    This project explores the challenge of forecasting foreign exchange
+                    reserves using a combination of macroeconomic indicators,
+                    geopolitical data, and public datasets collected from multiple
+                    external sources.
+                </p>
+
+                <p>
+                    I designed and implemented an end-to-end data pipeline using
+                    PySpark and Python, engineered predictive features, performed
+                    data reconciliation and validation, and trained machine learning
+                    models to forecast FX reserve levels. The project required
+                    addressing real-world issues such as missing data, temporal
+                    alignment, reporting delays, and heterogeneous data sources.
+                </p>
+
+                <p>
+                    Beyond forecasting performance, the project demonstrates skills
+                    in large-scale data processing, quantitative modeling,
+                    scientific computing, and data-driven investigation of complex
+                    systems.
+                </p>
+
+                <p>
+                    <strong>Skills:</strong>
+                    Python, PySpark, Pandas, NumPy, Scikit‑Learn,
+                    Random Forest Regression, Feature Engineering,
+                    Cross Validation, Machine Learning, Forecasting,
+                    Data Engineering, Scientific Computing
+                </p>
+
+                <a href="https://github.com/bravobryan/MLProject"
+                   class="button"
+                   target="_blank">
+                    View Project on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
 
 <!-- Academic Section -->
     <section class="education-section" id="education">
         <div class="container">
-            <h1>Academic Background</h1>
-            <p><strong>I hold a Master of Science in Data Analytics from Western Governors University, where I earned the Capstone Excellence Award for a geospatial analytics project that used K-Means clustering, ANOVA, and Tukey HSD to optimize e-bike station placement in Portland, OR. My graduate studies emphasized statistical modeling, machine learning, time-series forecasting, natural language processing, and large-scale data analysis, building a firm foundation in quantitative problem-solving along with computational research. These experiences now form the foundation for my transition into physics, where I apply data science, scientific computing, and mathematical modeling to pursue research interests within cosmology, computational physics, and other data-intensive scientific disciplines.</strong></p>
+            <h1>Education & Research Foundation</h1>
+            <p><strong>I hold a Master of Science in Data Analytics from Western Governors University, where I earned the Capstone Excellence Award for a geospatial analytics project that used K-Means clustering, ANOVA, and Tukey HSD to optimize e-bike station placement in Portland, OR. My graduate studies emphasized statistical modeling, machine learning, time-series forecasting, natural language processing, and large-scale data analysis, building a firm foundation in quantitative problem-solving along with computational research. These experiences now form the foundation for applying data science, scientific computing, and mathematical modelling to research-driven problems involving complex systems, sustainability, advanced technology, and scientific research.</strong></p>
             <div class="row">
                 <div class="col-m-1">
                     <div class="card">
                         <div class="card-body">
                             <h5 class="card-title">Bachelor of Science in Physics (Actively Pursuing)</h5>
                             <p class="card-text"><strong>Arizona State University (ASU)</strong></p>
-                            <p class="card-text">Building a foundation in classical mechanics, electromagnetism, quantum physics, thermodynamics, and advanced mathematics while preparing for graduate-level research in physics.</p>
+                            <p class="card-text">Building a foundation in physics, mathematics, and scientific reasoning while developing quantitative modeling and problem-solving skills for future research applications.</p>
                             <p>Drawing on professional experience in data engineering and analytics to develop expertise in scientific computing, computational modeling processes, and quantitative research.</p>
-                            <p>Pursuing research interests within cosmology, computational physics, and the application of modern data science techniques to fundamental questions about the universe.</p>
+                            <p>Pursuing research interests in cosmology, computational physics, and climate, and applying modern data science techniques to core questions about the universe</p>
                         </div>
                     </div>
                 </div>
@@ -204,16 +303,93 @@
         </div>
     </section>
 
+    <!-- Research Interests Section -->
+<section class="education-section" id="research-interests">
+    <div class="container">
+
+        <h1>Research Interests</h1>
+
+        <p>
+            I am interested in applying data science, scientific computing,
+            machine learning, and quantitative modeling to research-driven
+            problems involving complex systems.
+        </p>
+
+        <p>
+            My current studies in physics, mathematics, research ethics,
+            and sustainability are helping me build the foundation necessary
+            for research-intensive work and long-term doctoral study.
+        </p>
+
+        <div class="row">
+
+            <div class="col-sm-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Scientific Computing</h5>
+                        <p>
+                            Developing computational methods and data-driven
+                            approaches for understanding complex scientific
+                            systems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Quantitative Modeling</h5>
+                        <p>
+                            Applying mathematics, statistics, and machine
+                            learning to investigate real-world phenomena and
+                            support research.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Climate & Sustainability</h5>
+                        <p>
+                            Exploring how analytics and computational methods
+                            can contribute to sustainability challenges,
+                            environmental systems, and long-term decision making.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Data-Intensive Research</h5>
+                        <p>
+                            Investigating complex questions through large-scale
+                            data analysis, forecasting, modeling, and scientific
+                            reasoning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
     <!-- Professional Section -->
     <section class="education-section" id="professional">
         <div class="container">
-            <h1>Professional Experience</h1>
+            <h1>Experience</h1>
             <p><strong>Across roles in consulting and operations, I’ve delivered measurable improvements in data performance, governance, and decision-making:</strong></p>
             <div class="row">
                 <div class="col-sm-6">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title"><strong>Analyst Consultant</strong><p><em>Corios, LLC | Sep 2024 - Present</em></p></h5>
+                            <h5 class="card-title"><strong>Data Scientist & Analytics Consultant</strong><p><em>Corios, LLC | Sep 2024 - Present</em></p></h5>
                             <p class="card-text"><strong>Skills: PySpark | Big Data ETL | Cloud-Native Analytics | Cross-Team Collaboration</strong></p>
                             <p class="card-text">Delivered analytics solutions that improved data accessibility, optimized ETL performance, and enabled ML‑ready datasets across life insurance and banking clients. </p>
                             <p>•	Built and optimized ETL pipelines using PySpark, SQL, and AWS/Azure, including a successful analytics migration from SAS to PySpark syntax.</p>
@@ -264,7 +440,7 @@
                             <p class="card-text"><strong>Graduate Capstone Project:</strong> Identifying Optimal Locations for New E-Bike Stations using <strong>K-Means Clustering</strong> with <strong>ANOVA</strong> and <strong>Tukey HSD Testing</strong>.</p>
                             <blockquote class="badgr-badge" style="font-family: Helvetica, Roboto, &quot;Segoe UI&quot;, Calibri, sans-serif;"><a href="https://api.badgr.io/public/assertions/yiwACL6aRkCQiTJ5CEhWaQ"><img width="120px" height="120px" src="https://api.badgr.io/public/assertions/yiwACL6aRkCQiTJ5CEhWaQ/image"></a><p class="badgr-badge-name" style="hyphens: auto; overflow-wrap: break-word; word-wrap: break-word; margin: 0; font-size: 16px; font-weight: 600; font-style: normal; font-stretch: normal; line-height: 1.25; letter-spacing: normal; text-align: left; color: #05012c;">WGU Capstone Excellence Award</p><p class="badgr-badge-date" style="margin: 0; font-size: 12px; font-style: normal; font-stretch: normal; line-height: 1.67; letter-spacing: normal; text-align: left; color: #555555;"><strong style="font-size: 12px; font-weight: bold; font-style: normal; font-stretch: normal; line-height: 1.67; letter-spacing: normal; text-align: left; color: #000;">Awarded: </strong>May 19, 2024</p><p class="badgr-badge-recipient" style="margin: 0; font-size: 12px; font-style: normal; font-stretch: normal; line-height: 1.67; letter-spacing: normal; text-align: left; color: #555555;"><strong style="font-size: 12px; font-weight: bold; font-style: normal; font-stretch: normal; line-height: 1.67; letter-spacing: normal; text-align: left; color: #000;">Awarded To: </strong><span style="display: block;"> Bryan M Bravo</span></p><p style="margin: 16px 0; padding: 0;"><a class="badgr-badge-verify" target="_blank" href="https://badgecheck.io?url=https%3A%2F%2Fapi.badgr.io%2Fpublic%2Fassertions%2FyiwACL6aRkCQiTJ5CEhWaQ" style="box-sizing: content-box; display: flex; align-items: center; justify-content: center; margin: 0; font-size:14px; font-weight: bold; width: 48px; height: 16px; border-radius: 4px; border: solid 1px black; text-decoration: none; padding: 6px 16px; margin: 16px 0; color: black;">VERIFY</a></p><script async="async" src="https://wgu.badgr.com/assets/widgets.bundle.js"></script></blockquote>
                             <p class="card-text"><em>Skills: <strong>ANOVA Hypothesis Testing, Pairwise Tukey HSD Post-hoc Analysis, Python, Jupyter Notebook, SciPy, Scikit-Learn, Pandas, GeoPandas, Folium, Matplotlib, and Seaborn.</strong></em></p>
-                            <p class="card-text"><em>To maintain academic integrity, the project documents and source code is available upon request.</em></p>
+                           
                         </div>
                     </div>
                 </div>
@@ -275,7 +451,7 @@
                             <h5 class="card-title"><strong>Sentiment Analysis using a Recurrent Neural Network (RNN) Deep Learning Model</strong><p>Keras and Natural Language Processing Techniques (NLP)</p></h5>
                             <p class="card-text"><strong>Academic Project:</strong> Created <strong>tokenized data</strong> from Amazon product reviews, prepared by identifying and removing <strong>unusual characters</strong>, <strong>punctuation</strong>, and <strong>English stop words</strong>. Additionally, the final RNN model performed well with a <strong>0.80 accuracy score</strong>.</p>
                             <p class="card-text"><em>Skills: <strong>Tensorflow, Keras, Natural Language Processing (NLP), Python Programming, Recurrent Neural Network (RNN), and Deep Learning Modeling.</strong></em></p>
-                            <p class="card-text"><em>To maintain academic integrity, the project documents and source code is available upon request.</em></p>
+                           
                         </div>
                     </div>
                 </div>
@@ -286,7 +462,7 @@
                             <h5 class="card-title"><strong>Time-Series Modeling.</strong><p>ARIMA Models and Python</p></h5>
                             <p class="card-text"><strong>Academic Project:</strong> Used an <strong>ARIMA</strong> machine learning model to generate a forecast for hospital revenue. Ensured accurate forecast performance by preparing the data, identifying the optimal ARIMA model, and evaluating the model.</p>
                             <p class="card-text"><em>Skills: <strong>ARIMA Modeling, ACF, PACF, Python, Jupyter Notebook, statsmodels, SciPy, Pandas, Matplotlib, and Seaborn.</strong></em></p>
-                            <p class="card-text"><em>To maintain academic integrity, the project documents and source code is available upon request.</em></p>
+                           
                         </div>
                     </div>
                 </div>
@@ -297,7 +473,7 @@
                             <h5 class="card-title"><strong>Data Analysis Through Tableau</strong><p>Tableau Desktop, pgAdmin4, and postgreSQL</p></h5>
                             <p class="card-text"><strong>Academic Project:</strong> Imported data using <strong>SQL operations</strong>. Connected <strong>Tableau Desktop</strong> directly to the project's database and imported only the data needed for dashboard creation for <strong>computational efficiency</strong>. Provided data insights for a non-technical audience and <strong>created an interactive dashboard</strong> helping stakeholders make informed decisions.</p>
                             <p class="card-text"><em>Skills: <strong>Tableau Desktop, SQL, and Dashboard Creation.</strong></em></p>
-                            <p class="card-text"><em>To maintain academic integrity, the project documents and source code is available upon request.</em></p>
+                           
                         </div>
                     </div>
                 </div>
